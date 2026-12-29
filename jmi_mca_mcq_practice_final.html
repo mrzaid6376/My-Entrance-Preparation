@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>JMI MCA • MCQ Practice</title>
+<style>
+:root{--bg:#0b1220;--panel:#131f33;--text:#edf4ff;--muted:#9aabc4;--line:#2a3b56;--accent:#7c9cff;--teal:#5eead4;--good:#28c58a;--bad:#ff6b7a}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 12% 0%,#20345b 0,transparent 34%),radial-gradient(circle at 95% 20%,#183b45 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{width:min(900px,calc(100% - 28px));margin:25px auto 45px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,#7896ff,#5eead4);color:#081426;font-weight:900;font-size:20px}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--teal);font-weight:800}.brand h1{font-size:19px;margin:2px 0 0}.btn{border:1px solid var(--line);background:#1b2a42;color:var(--text);padding:10px 15px;border-radius:12px;font-weight:750;cursor:pointer}.btn:hover{border-color:var(--accent)}.btn.primary{background:linear-gradient(135deg,#7896ff,#5f7df1);border:0;color:#081426}
+.hero,.card{border:1px solid #30445f;border-radius:23px;background:linear-gradient(145deg,#1a2a44ed,#111d30ed);box-shadow:0 16px 45px #0003}.hero{padding:24px;margin-bottom:18px}.hero h2{font-size:clamp(24px,4vw,34px);margin:0 0 8px}.hero p{margin:0;color:var(--muted);line-height:1.6}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:19px}.stat{background:#0e1a2c99;border:1px solid #2a3d58;border-radius:15px;padding:12px}.stat strong{display:block;font-size:21px}.stat span{font-size:12px;color:var(--muted)}
+.card{padding:22px}.quiz-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.pill{font-size:12px;color:var(--teal);background:#153b3b;padding:7px 11px;border-radius:999px;font-weight:800}.qnum{font-size:12px;color:var(--muted);font-weight:800;letter-spacing:1px}.progress{height:7px;background:#26364e;border-radius:20px;overflow:hidden;margin:12px 0 23px}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--teal));transition:width .3s}.question{font-size:clamp(19px,3vw,24px);line-height:1.45;margin:8px 0 22px}.options{display:grid;gap:11px}.option{width:100%;display:flex;align-items:center;gap:13px;text-align:left;padding:14px 15px;border:1px solid #30415b;border-radius:15px;background:#17263b;color:var(--text);font-size:15px;cursor:pointer;transition:.18s}.option:hover:not(:disabled){border-color:var(--accent);background:#203452;transform:translateX(2px)}.letter{width:30px;height:30px;flex:0 0 30px;border-radius:9px;background:#263a58;display:grid;place-items:center;color:#bcd0f4;font-weight:900}.option.correct{border-color:var(--good);background:#12382f}.option.correct .letter{background:var(--good);color:#062218}.option.wrong{border-color:var(--bad);background:#3a202d}.option.wrong .letter{background:var(--bad);color:#260b12}.option:disabled{cursor:default}.feedback{margin-top:16px;padding:13px 15px;border-radius:13px;line-height:1.5;display:none}.feedback.show{display:block}.feedback.good{background:#10382f;color:#baf6df;border:1px solid #216b55}.feedback.bad{background:#3b202c;color:#ffd0d5;border:1px solid #773b4a}.next-note{text-align:center;color:var(--muted);font-size:12px;margin-top:14px;min-height:18px}.result{text-align:center;padding:25px 10px}.score{font-size:54px;font-weight:900;background:linear-gradient(90deg,#91aaff,#5eead4);color:transparent;background-clip:text}.muted{color:var(--muted);font-size:13px}.empty{text-align:center;padding:35px 12px;color:var(--muted)}footer{text-align:center;color:#70829d;font-size:12px;margin-top:18px}
+@media(max-width:600px){.wrap{margin-top:16px}.hero,.card{padding:17px}.brand h1{font-size:16px}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:18px}.top .btn{padding:9px 11px;font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand"><div class="logo">J</div><div><div class="eyebrow">ENTRANCE PREPARATION</div><h1>JMI MCA • MCQ Practice</h1></div></div>
+  <button class="btn" id="restartBtn">↻ Restart</button>
+</header>
+<section class="hero">
+  <div class="stats">
+    <div class="stat"><strong id="totalStat">0</strong><span>Total Questions</span></div>
+    <div class="stat"><strong id="doneStat">0</strong><span>Attempted</span></div>
+    <div class="stat"><strong id="scoreStat">0%</strong><span>Accuracy</span></div>
+  </div>
+</section>
+<main class="card">
+  <div class="quiz-head"><span class="pill" id="topicPill">MCQ's</span><span class="qnum" id="counter">QUESTION 0 / 0</span></div>
+  <div class="progress"><div class="bar" id="progressBar"></div></div>
+  <div id="questionArea"></div>
+</main>
+<footer>New MCQs add karne ke liye HTML code mein JavaScript ke <b>questionBank</b> array ko edit karo.</footer>
+</div>
+<script>
+// =======================================================
+// ADD YOUR MCQs HERE.
+// a: 0 = A, 1 = B, 2 = C, 3 = D
+// Each question must have exactly 4 options.
+// =======================================================
+const questionBank = [
+  {
+    id: 1,
+    q: "Which data structure follows the LIFO principle?",
+    o: ["Queue", "Stack", "Tree", "Graph"],
+    a: 1,
+    t: "Data Structures",
+    e: "Stack follows Last In, First Out (LIFO)."
+  },
+  {
+    id: 2,
+    q: "What is the worst-case time complexity of binary search on a sorted array?",
+    o: ["O(n)", "O(1)", "O(log n)", "O(n log n)"],
+    a: 2,
+    t: "Algorithms",
+    e: "Binary search halves the search range at each step."
+  },
+  {
+    id: 3,
+    q: "Which of the following is not a basic data type in C?",
+    o: ["int", "char", "float", "array"],
+    a: 3,
+    t: "C Language",
+    e: "Array is a derived data type in C."
+  }
+];
+
+let questions = [], currentIndex = 0, attempted = 0, correctCount = 0, answered = false, autoTimer = null;
+const letters = ["A","B","C","D"];
+function shuffle(array){
+  const a = array.slice();
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  return a;
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function updateStats(){
+  document.getElementById("totalStat").textContent=questionBank.length;
+  document.getElementById("doneStat").textContent=attempted;
+  document.getElementById("scoreStat").textContent=attempted?Math.round(correctCount/attempted*100)+"%":"0%";
+}
+function startQuiz(){
+  clearTimeout(autoTimer);
+  questions=shuffle(questionBank);
+  currentIndex=0;attempted=0;correctCount=0;answered=false;
+  updateStats();renderQuestion();
+}
+function renderQuestion(){
+  const area=document.getElementById("questionArea");
+  if(!questions.length){
+    document.getElementById("counter").textContent="QUESTION 0 / 0";
+    document.getElementById("progressBar").style.width="0%";
+    area.innerHTML='<div class="empty"><h3>No MCQs added yet</h3><p>HTML code ke questionBank array mein MCQs add karo.</p></div>';
+    return;
+  }
+  if(currentIndex>=questions.length){showResult();return;}
+  answered=false;
+  const q=questions[currentIndex];
+  const options=shuffle(q.o.map((text,index)=>({text,correct:index===q.a})));
+  document.getElementById("topicPill").textContent="MCQ's";
+  document.getElementById("counter").textContent=`QUESTION ${currentIndex+1} / ${questions.length}`;
+  document.getElementById("progressBar").style.width=`${currentIndex/questions.length*100}%`;
+  area.innerHTML=`<div class="qnum">SELECT THE CORRECT ANSWER</div>
+    <h2 class="question">${esc(q.q)}</h2>
+    <div class="options">${options.map((op,i)=>`<button class="option" data-correct="${op.correct}"><span class="letter">${letters[i]}</span><span>${esc(op.text)}</span></button>`).join("")}</div>
+    <div class="feedback" id="feedback"></div>
+    <div class="next-note" id="nextNote">Choose one option</div>`;
+  area.querySelectorAll(".option").forEach(button=>button.addEventListener("click",()=>selectAnswer(button,q)));
+}
+function selectAnswer(button,q){
+  if(answered)return;
+  answered=true;attempted++;
+  const isCorrect=button.dataset.correct==="true";
+  if(isCorrect)correctCount++;
+  document.querySelectorAll(".option").forEach(b=>{
+    b.disabled=true;
+    if(b.dataset.correct==="true")b.classList.add("correct");
+  });
+  if(!isCorrect)button.classList.add("wrong");
+  const feedback=document.getElementById("feedback");
+  feedback.className="feedback show "+(isCorrect?"good":"bad");
+  feedback.innerHTML=`<strong>${isCorrect?"✓ Correct!":"✕ Incorrect!"}</strong> ${q.e?esc(q.e):"Correct answer is highlighted."}`;
+  document.getElementById("nextNote").textContent="Next question loading…";
+  updateStats();
+  autoTimer=setTimeout(()=>{currentIndex++;renderQuestion();},1100);
+}
+function showResult(){
+  document.getElementById("progressBar").style.width="100%";
+  document.getElementById("counter").textContent=`COMPLETED • ${questions.length} QUESTIONS`;
+  document.getElementById("questionArea").innerHTML=`<div class="result"><div class="score">${questions.length?Math.round(correctCount/questions.length*100):0}%</div><h2>Practice completed!</h2><p class="muted">You answered ${correctCount} out of ${questions.length} questions correctly.</p><button class="btn primary" id="againBtn">↻ Practice Again — New Random Order</button></div>`;
+  document.getElementById("againBtn").onclick=startQuiz;
+}
+document.getElementById("restartBtn").addEventListener("click",startQuiz);
+startQuiz();
+</script>
+</body>
+</html>
