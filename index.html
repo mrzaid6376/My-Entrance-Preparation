@@ -586,6 +586,685 @@ const questionBank = [
   t: "C Programming",
   e: "The %ld format specifier is used with printf() to print a long int value in C."
 },
+{
+  id: 69,
+  q: "Which format specifier is used to print a long double in C?",
+  o: ["%f", "%lf", "%Lf", "%ld"],
+  a: 2,
+  t: "C Programming",
+  e: "The %Lf format specifier is used with printf() to print a long double value in C."
+},
+{
+  id: 70,
+  q: "Which data type is used to represent no value in C?",
+  o: ["int", "char", "float", "void"],
+  a: 3,
+  t: "C Programming",
+  e: "The void data type represents the absence of a value in C. It is commonly used for functions that do not return a value."
+},
+{
+  id: 71,
+  q: "Which C data type generally requires one byte of memory?",
+  o: ["int", "char", "float", "double"],
+  a: 1,
+  t: "C Programming",
+  e: "The char data type generally occupies 1 byte of memory in C."
+},
+{
+  id: 72,
+  q: "Which C data type generally requires 8 bytes of memory?",
+  o: ["int", "char", "float", "double"],
+  a: 3,
+  t: "C Programming",
+  e: "The double data type generally occupies 8 bytes of memory in C."
+},
+{
+  id: 73,
+  q: "Which C data type generally requires 4 bytes of memory?",
+  o: ["char", "float", "double", "void"],
+  a: 1,
+  t: "C Programming",
+  e: "The float data type generally occupies 4 bytes of memory in C. The int data type also generally occupies 4 bytes on modern systems."
+},
+{
+  id: 74,
+  q: "Which C data type generally requires 4 bytes of memory?",
+  o: ["char", "int", "double", "void"],
+  a: 1,
+  t: "C Programming",
+  e: "The int data type generally occupies 4 bytes of memory on modern systems."
+},
+{
+  id: 75,
+  q: "Which data type has the highest precision among floating-point data types in C?",
+  o: ["float", "double", "long double", "int"],
+  a: 2,
+  t: "C Programming",
+  e: "The long double type provides at least as much precision as double and generally offers the highest precision among standard floating-point types. Actual precision depends on the compiler and system."
+},
+{
+  id: 76,
+  q: "Which data type can store both positive and negative whole numbers in C?",
+  o: ["unsigned int", "signed int", "float", "char"],
+  a: 1,
+  t: "C Programming",
+  e: "The signed int data type can store both positive and negative whole numbers, as well as zero."
+},
+{
+  id: 77,
+  q: "Which data type can store only non-negative integer values in C?",
+  o: ["signed int", "float", "unsigned int", "double"],
+  a: 2,
+  t: "C Programming",
+  e: "The unsigned int data type stores only non-negative integer values, including zero."
+},
+{
+  id: 78,
+  q: "Which data type is used to store a very large integer value in C?",
+  o: ["int", "char", "long long int", "float"],
+  a: 2,
+  t: "C Programming",
+  e: "The long long int data type can store a larger range of integer values than int and long int."
+},
+{
+  id: 79,
+  q: "Which data type is used to store large integer values in C?",
+  o: ["char", "int", "long int", "float"],
+  a: 2,
+  t: "C Programming",
+  e: "The long int data type can store a larger range of integer values than int on many systems. long long int provides at least as much range as long int."
+},
+{
+  id: 80,
+  q: "In C, an array is used to:",
+  o: [
+    "Store only one value",
+    "Store multiple elements of the same data type",
+    "Store different data types only",
+    "Perform mathematical operations"
+  ],
+  a: 1,
+  t: "C Programming",
+  e: "An array stores multiple elements of the same data type under a single name. Each element is accessed using an index."
+},
+{
+  id: 81,
+  q: "In C, a pointer is used to:",
+  o: [
+    "Store a character",
+    "Store a floating-point value",
+    "Store the memory address of another variable",
+    "Store multiple elements"
+  ],
+  a: 2,
+  t: "C Programming",
+  e: "A pointer is a variable that stores the memory address of another variable."
+},
+{
+  id: 82,
+  q: "In C, a function is used to:",
+  o: [
+    "Store memory addresses",
+    "Perform a specific task",
+    "Store multiple elements",
+    "Store characters"
+  ],
+  a: 1,
+  t: "C Programming",
+  e: "A function is a block of code designed to perform a specific task. It may return a value or use void if it does not return a value."
+},
+{
+  id: 83,
+  q: "In C, a structure is used to:",
+  o: [
+    "Store only integer values",
+    "Store multiple elements of the same data type",
+    "Group different data types under a single name",
+    "Store memory addresses"
+  ],
+  a: 2,
+  t: "C Programming",
+  e: "A structure (struct) is a user-defined data type that groups variables of different data types under a single name."
+},
+{
+  id: 84,
+  q: "In C, a union is used to:",
+  o: [
+    "Store only integer values",
+    "Group different data types using shared memory",
+    "Store multiple elements of the same data type",
+    "Store memory addresses"
+  ],
+  a: 1,
+  t: "C Programming",
+  e: "A union is a user-defined data type in which all members share the same memory location. Only one member's value is meaningfully stored at a time."
+},
+{
+  id: 85,
+  q: "In C, enum is used to:",
+  o: [
+    "Store memory addresses",
+    "Define a set of named integer constants",
+    "Group different data types",
+    "Store floating-point values"
+  ],
+  a: 1,
+  t: "C Programming",
+  e: "An enum (enumeration) is a user-defined data type used to define a set of named integer constants."
+},
+{
+  id: 86,
+  q: "In C, typedef is used to:",
+  o: [
+    "Store memory addresses",
+    "Create an alternative name for an existing data type",
+    "Define integer constants",
+    "Group different data types"
+  ],
+  a: 1,
+  t: "C Programming",
+  e: "The typedef keyword is used to create an alias (alternative name) for an existing data type."
+},
+{
+  id: 87,
+  q: "Which operator is used for addition in C?",
+  o: ["+", "-", "*", "/"],
+  a: 0,
+  t: "C Programming - Arithmetic Operators",
+  e: "The + operator is used for addition."
+},
+{
+  id: 88,
+  q: "Which operator is used for subtraction in C?",
+  o: ["*", "/", "-", "+"],
+  a: 2,
+  t: "C Programming - Arithmetic Operators",
+  e: "The - operator is used for subtraction."
+},
+{
+  id: 89,
+  q: "Which operator is used for multiplication in C?",
+  o: ["/", "%", "*", "+"],
+  a: 2,
+  t: "C Programming - Arithmetic Operators",
+  e: "The * operator is used for multiplication."
+},
+{
+  id: 90,
+  q: "Which operator is used for division in C?",
+  o: ["%", "/", "+", "-"],
+  a: 1,
+  t: "C Programming - Arithmetic Operators",
+  e: "The / operator is used for division."
+},
+{
+  id: 91,
+  q: "Which operator is used to find the remainder in C?",
+  o: ["+", "*", "/", "%"],
+  a: 3,
+  t: "C Programming - Arithmetic Operators",
+  e: "The % operator is used to find the remainder of integer division."
+},
+{
+  id: 92,
+  q: "Which operator is used to check equality in C?",
+  o: ["=", "==", "!=", ">"],
+  a: 1,
+  t: "C Programming - Relational Operators",
+  e: "The == operator checks whether two values are equal."
+},
+{
+  id: 93,
+  q: "Which operator is used to check whether a value is not equal to another value?",
+  o: ["==", "<", "!=", ">"],
+  a: 2,
+  t: "C Programming - Relational Operators",
+  e: "The != operator checks whether two values are not equal."
+},
+{
+  id: 94,
+  q: "Which operator is used to check whether the left operand is greater than the right operand?",
+  o: ["<", ">=", ">", "=="],
+  a: 2,
+  t: "C Programming - Relational Operators",
+  e: "The > operator checks whether the left operand is greater than the right operand."
+},
+{
+  id: 95,
+  q: "Which operator is used to check whether a value is less than another value?",
+  o: [">", "<", "==", "!="],
+  a: 1,
+  t: "C Programming - Relational Operators",
+  e: "The < operator checks whether the left operand is less than the right operand."
+},
+{
+  id: 96,
+  q: "Which operator checks whether a value is greater than or equal to another value?",
+  o: ["<=", ">=", ">", "=="],
+  a: 1,
+  t: "C Programming - Relational Operators",
+  e: "The >= operator checks whether the left operand is greater than or equal to the right operand."
+},
+{
+  id: 97,
+  q: "Which operator checks whether a value is less than or equal to another value?",
+  o: [">=", "<=", "<", "!="],
+  a: 1,
+  t: "C Programming - Relational Operators",
+  e: "The <= operator checks whether the left operand is less than or equal to the right operand."
+},
+{
+  id: 98,
+  q: "Which operator is used for logical AND in C?",
+  o: ["||", "!", "&&", "&"],
+  a: 2,
+  t: "C Programming - Logical Operators",
+  e: "The && operator returns true (1) when both conditions are true."
+},
+{
+  id: 99,
+  q: "Which operator is used for logical OR in C?",
+  o: ["&&", "||", "!", "|"],
+  a: 1,
+  t: "C Programming - Logical Operators",
+  e: "The || operator returns true (1) when at least one condition is true."
+},
+{
+  id: 100,
+  q: "Which operator is used for logical NOT in C?",
+  o: ["&&", "||", "!", "~"],
+  a: 2,
+  t: "C Programming - Logical Operators",
+  e: "The ! operator reverses the logical value of a condition."
+},
+{
+  id: 101,
+  q: "Which operator is used to increment a variable by 1 in C?",
+  o: ["--", "++", "+=", "!="],
+  a: 1,
+  t: "C Programming - Increment and Decrement Operators",
+  e: "The ++ operator increases the value of a variable by 1."
+},
+{
+  id: 102,
+  q: "Which operator is used to decrement a variable by 1 in C?",
+  o: ["++", "--", "-=", "=="],
+  a: 1,
+  t: "C Programming - Increment and Decrement Operators",
+  e: "The -- operator decreases the value of a variable by 1."
+},
+{
+  id: 103,
+  q: "Which operator is known as the conditional (ternary) operator in C?",
+  o: ["&&", "?:", "||", "!="],
+  a: 1,
+  t: "C Programming - Conditional (Ternary) Operator",
+  e: "The ?: operator is called the conditional or ternary operator because it uses three operands."
+},
+{
+  id: 104,
+  q: "Which operator is used for simple assignment in C?",
+  o: ["==", "=", "+=", "!="],
+  a: 1,
+  t: "C Programming - Assignment Operators",
+  e: "The = operator assigns the right-hand value to the left-hand variable."
+},
+{
+  id: 105,
+  q: "Which operator is used for addition assignment in C?",
+  o: ["-=", "*=", "+=", "/="],
+  a: 2,
+  t: "C Programming - Assignment Operators",
+  e: "The += operator adds a value to a variable and assigns the result to it."
+},
+{
+  id: 106,
+  q: "Which operator is used for subtraction assignment in C?",
+  o: ["+=", "-=", "*=", "%="],
+  a: 1,
+  t: "C Programming - Assignment Operators",
+  e: "The -= operator subtracts a value from a variable and assigns the result to it."
+},
+{
+  id: 107,
+  q: "Which operator is used for multiplication assignment in C?",
+  o: ["*=", "/=", "+=", "-="],
+  a: 0,
+  t: "C Programming - Assignment Operators",
+  e: "The *= operator multiplies a variable by a value and assigns the result to it."
+},
+{
+  id: 108,
+  q: "Which operator is used for division assignment in C?",
+  o: ["%=", "/=", "*=", "-="],
+  a: 1,
+  t: "C Programming - Assignment Operators",
+  e: "The /= operator divides a variable by a value and assigns the result to it."
+},
+{
+  id: 109,
+  q: "Which operator is used for modulus assignment in C?",
+  o: ["+=", "/=", "%=", "*="],
+  a: 2,
+  t: "C Programming - Assignment Operators",
+  e: "The %= operator calculates the remainder and assigns it to the variable."
+},
+{
+  id: 110,
+  q: "Which operator is used for bitwise AND in C?",
+  o: ["&&", "&", "|", "^"],
+  a: 1,
+  t: "C Programming - Bitwise Operators",
+  e: "The & operator performs bitwise AND on corresponding bits of two operands."
+},
+{
+  id: 111,
+  q: "Which operator is used for bitwise OR in C?",
+  o: ["||", "&", "|", "^"],
+  a: 2,
+  t: "C Programming - Bitwise Operators",
+  e: "The | operator performs bitwise OR on corresponding bits."
+},
+{
+  id: 112,
+  q: "Which operator is used for bitwise XOR in C?",
+  o: ["&", "|", "^", "~"],
+  a: 2,
+  t: "C Programming - Bitwise Operators",
+  e: "The ^ operator performs bitwise XOR. It gives 1 when the corresponding bits are different."
+},
+{
+  id: 113,
+  q: "Which operator is used for bitwise NOT in C?",
+  o: ["!", "~", "^", "&"],
+  a: 1,
+  t: "C Programming - Bitwise Operators",
+  e: "The ~ operator reverses each bit: 0 becomes 1 and 1 becomes 0."
+},
+{
+  id: 114,
+  q: "Which operator is used for left shift in C?",
+  o: [">>", "<<", "&", "|"],
+  a: 1,
+  t: "C Programming - Bitwise Operators",
+  e: "The << operator shifts the bits of a number to the left."
+},
+{
+  id: 115,
+  q: "Which operator is used for right shift in C?",
+  o: ["<<", ">>", "^", "~"],
+  a: 1,
+  t: "C Programming - Bitwise Operators",
+  e: "The >> operator shifts the bits of a number to the right."
+},
+{
+  id: 116,
+  q: "Which category of operators has the highest precedence in C?",
+  o: ["Arithmetic operators", "Relational operators", "Postfix operators", "Logical operators"],
+  a: 2,
+  t: "C Programming - Operator Precedence",
+  e: "Postfix operators such as x++, function call (), array subscript [], and member access . have the highest precedence in C."
+},
+{
+  id: 117,
+  q: "In C, which operator has the highest precedence?",
+  o: ["*", "/", "()", "++ (Postfix)"],
+  a: 2,
+  t: "C Programming - Operator Precedence",
+  e: "The parentheses () used for function calls have the highest precedence in C."
+},
+{
+  id: 118,
+  q: "Which operator is used to get the address of a variable in C?",
+  o: ["*", "&", "->", "."],
+  a: 1,
+  t: "C Programming - Special Operators",
+  e: "The & operator is used to obtain the memory address of a variable."
+},
+{
+  id: 119,
+  q: "Which symbol is used to declare a pointer variable in C?",
+  o: ["&", "*", "->", "%"],
+  a: 1,
+  t: "C Programming - Special Operators",
+  e: "The * symbol is used in pointer declarations to indicate that a variable is a pointer."
+},
+{
+  id: 120,
+  q: "Which operator is used for equality comparison in C?",
+  o: ["=", "==", "!=", "<"],
+  a: 1,
+  t: "C Programming - Relational Operators",
+  e: "The == operator checks whether two values are equal."
+},
+{
+  id: 121,
+  q: "What is a unary operator in C?",
+  o: [
+    "An operator that works on two operands",
+    "An operator that works on three operands",
+    "An operator that works on a single operand",
+    "An operator that works on four operands"
+  ],
+  a: 2,
+  t: "C Programming - Unary Operators",
+  e: "A unary operator operates on a single operand."
+},
+{
+  id: 122,
+  q: "In C, the sizeof operator is used to:",
+  o: [
+    "Find the address of a variable",
+    "Determine the size of a data type or variable in bytes",
+    "Compare two values",
+    "Allocate memory dynamically"
+  ],
+  a: 1,
+  t: "C Programming - Special Operators",
+  e: "The sizeof operator returns the size of a data type or variable in bytes."
+},
+{
+  id: 123,
+  q: "In C, the comma ( , ) operator is used to:",
+  o: [
+    "Compare two values",
+    "Evaluate multiple expressions from left to right",
+    "Find the size of a variable",
+    "Store memory addresses"
+  ],
+  a: 1,
+  t: "C Programming - Special Operators",
+  e: "The comma operator evaluates multiple expressions from left to right, and the value of the last expression becomes the result."
+},
+{
+  id: 124,
+  q: "In C, the dot (.) and arrow (->) operators are used to:",
+  o: [
+    "Perform arithmetic operations",
+    "Access structure or union members",
+    "Compare two values",
+    "Find the size of a variable"
+  ],
+  a: 1,
+  t: "C Programming - Special Operators",
+  e: "The dot (.) operator accesses members using a structure or union variable, while the arrow (->) operator accesses members through a pointer to a structure or union."
+},
+{
+  id: 125,
+  q: "Which operator is used to access a structure member through a pointer in C?",
+  o: [".", "->", "*", "&"],
+  a: 1,
+  t: "C Programming - Special Operators",
+  e: "The arrow (->) operator is used to access structure members through a pointer."
+},
+{
+  id: 126,
+  q: "Which operator is used to access a structure member directly using a normal structure variable in C?",
+  o: [".", "->", "*", "&"],
+  a: 0,
+  t: "C Programming - Special Operators",
+  e: "The dot (.) operator is used to access structure members directly through a structure variable."
+},
+{
+  id: 127,
+  q: "Which operator is used to access the value stored at an address using a pointer in C?",
+  o: ["&", "*", "->", "."],
+  a: 1,
+  t: "C Programming - Special Operators",
+  e: "The * operator (dereference operator) is used to access the value stored at the memory address held by a pointer."
+},
+{
+  id: 128,
+  q: "In C, which function is used to display output on the screen?",
+  o: ["scanf()", "printf()", "getchar()", "gets()"],
+  a: 1,
+  t: "C Programming - Input and Output Functions",
+  e: "The printf() function is used to display formatted output on the screen."
+},
+{
+  id: 129,
+  q: "In C, which function is used to take input from the user?",
+  o: ["printf()", "scanf()", "puts()", "putchar()"],
+  a: 1,
+  t: "C Programming - Input and Output Functions",
+  e: "The scanf() function is used to read formatted input from the user."
+},
+{
+  id: 130,
+  q: "In C, which function is used to read a single character?",
+  o: ["printf()", "scanf()", "getchar()", "puts()"],
+  a: 2,
+  t: "C Programming - Input and Output Functions",
+  e: "The getchar() function reads a single character from standard input."
+},
+{
+  id: 131,
+  q: "In C, which function is used to display a single character?",
+  o: ["getchar()", "printf()", "putchar()", "scanf()"],
+  a: 2,
+  t: "C Programming - Input and Output Functions",
+  e: "The putchar() function is used to display a single character on the screen."
+},
+{
+  id: 132,
+  q: "In C, which function is used to display a string?",
+  o: ["getchar()", "puts()", "scanf()", "putchar()"],
+  a: 1,
+  t: "C Programming - Input and Output Functions",
+  e: "The puts() function is used to display a string on the screen and automatically adds a newline character at the end."
+},
+{
+  id: 133,
+  q: "In C, which function is used to read a string?",
+  o: ["puts()", "putchar()", "fgets()", "getchar()"],
+  a: 2,
+  t: "C Programming - Input and Output Functions",
+  e: "The fgets() function is used to read a string from standard input. It is safer than the old gets() function because it limits the number of characters read."
+},
+{
+  id: 134,
+  q: "Which function is used to write a string to a file in C?",
+  o: ["fgets()", "fputs()", "puts()", "getchar()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fputs() function writes a string to a file."
+},
+{
+  id: 135,
+  q: "In C, which function is used to close a file?",
+  o: ["fopen()", "fclose()", "fputs()", "fgets()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fclose() function is used to close an opened file and release associated resources."
+},
+{
+  id: 136,
+  q: "In C, which function is used to open a file?",
+  o: ["fclose()", "fopen()", "fputs()", "fgets()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fopen() function is used to open a file in a specified mode, such as read (r), write (w), or append (a)."
+},
+{
+  id: 137,
+  q: "In C, which function is used to write formatted data to a file?",
+  o: ["fscanf()", "fprintf()", "fputs()", "fgets()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fprintf() function is used to write formatted data to a file."
+},
+{
+  id: 138,
+  q: "In C, which function is used to read formatted data from a file?",
+  o: ["fprintf()", "fscanf()", "fputs()", "fgets()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fscanf() function is used to read formatted data from a file."
+},
+{
+  id: 139,
+  q: "Which function is used to read a single character from a file in C?",
+  o: ["fputc()", "fgetc()", "fgets()", "fputs()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fgetc() function reads a single character from a file."
+},
+{
+  id: 140,
+  q: "Which function is used to write a character to a file in C?",
+  o: ["fgetc()", "fputc()", "fgets()", "fputs()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fputc() function writes a single character to a specified file."
+},
+{
+  id: 141,
+  q: "Which function is used to read binary data from a file in C?",
+  o: ["fwrite()", "fread()", "fscanf()", "fgets()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fread() function is used to read binary data from a file."
+},
+{
+  id: 142,
+  q: "Which function is used to write binary data to a file in C?",
+  o: ["fread()", "fwrite()", "fputc()", "fprintf()"],
+  a: 1,
+  t: "C Programming - File Handling",
+  e: "The fwrite() function is used to write binary data to a file."
+},
+{
+  id: 143,
+  q: "Which function is used to find the length of a string in C?",
+  o: ["strcpy()", "strcmp()", "strlen()", "strcat()"],
+  a: 2,
+  t: "C Programming - String Functions",
+  e: "The strlen() function returns the length of a string, excluding the null character (\\0)."
+},
+{
+  id: 144,
+  q: "Which function is used to copy one string into another in C?",
+  o: ["strlen()", "strcat()", "strcpy()", "strcmp()"],
+  a: 2,
+  t: "C Programming - String Functions",
+  e: "The strcpy() function copies the source string into the destination string."
+},
+{
+  id: 145,
+  q: "In C, which function is used to compare two strings?",
+  o: ["strcpy()", "strlen()", "strcmp()", "strcat()"],
+  a: 2,
+  t: "C Programming - String Functions",
+  e: "The strcmp() function compares two strings lexicographically. It returns 0 if both strings are equal."
+},
+{
+  id: 146,
+  q: "In C, which function is used to concatenate (join) two strings?",
+  o: ["strcmp()", "strcpy()", "strlen()", "strcat()"],
+  a: 3,
+  t: "C Programming - String Functions",
+  e: "The strcat() function joins the source string to the end of the destination string."
+},
 
 
 
