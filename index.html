@@ -33,7 +33,7 @@
   <div class="progress"><div class="bar" id="progressBar"></div></div>
   <div id="questionArea"></div>
 </main>
-<footer>New MCQs add karne ke liye HTML code mein JavaScript ke <b>questionBank</b> array ko edit karo.</footer>
+  
 </div>
 <script>
 // =======================================================
@@ -42,24 +42,577 @@
 // Each question must have exactly 4 options.
 // =======================================================
 const questionBank = [
+{
+  id: 1,
+  q: "Who is known as the Father ( creator ) of the Computer?",
+  o: ["Alan Turing", "Charles Babbage", "John von Neumann", "Blaise Pascal"],
+  a: 1,
+  t: "Computer Fundamentals",
+  e: "Charles Babbage is known as the Father of the Computer because he designed the Analytical Engine, a mechanical general-purpose computer."
+},
+{
+  id: 2,
+  q: "What is the full form of BIOS?",
+  o: ["Basic Input Output System", "Binary Input Output System", "Basic Integrated Operating System", "Boot Input Operating System"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "BIOS stands for Basic Input/Output System. It is firmware that initializes hardware and helps start the operating system when a computer is powered on."
+},
+{
+  id: 3,
+  q: "What is the full form of CPU?",
+  o: ["Central Processing Unit", "Computer Processing Unit", "Central Program Unit", "Control Processing Unit"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "CPU stands for Central Processing Unit. It is known as the brain of the computer because it executes instructions and processes data."
+},
+{
+  id: 4,
+  q: "What is the full form of URL?",
+  o: ["Uniform Resource Locator", "Universal Resource Link", "Uniform Reference Locator", "Universal Reference Link"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "URL stands for Uniform Resource Locator. It is the address used to access a resource on the internet."
+},
+{
+  id: 5,
+  q: "What is the base (radix) of the binary number system?",
+  o: ["2", "8", "10", "16"],
+  a: 0,
+  t: "Number System",
+  e: "The binary number system has a base (radix) of 2 because it uses only two digits: 0 and 1."
+},
+{
+  id: 6,
+  q: "What is the base (radix) of the octal number system?",
+  o: ["2", "8", "10", "16"],
+  a: 1,
+  t: "Number System",
+  e: "The octal number system has a base (radix) of 8 because it uses eight digits, from 0 to 7."
+},
+{
+  id: 7,
+  q: "What is the base (radix) of the decimal number system?",
+  o: ["2", "8", "10", "16"],
+  a: 2,
+  t: "Number System",
+  e: "The decimal number system has a base (radix) of 10 because it uses ten digits, from 0 to 9."
+},
+{
+  id: 8,
+  q: "What is the base (radix) of the hexadecimal number system?",
+  o: ["2", "8", "10", "16"],
+  a: 3,
+  t: "Number System",
+  e: "The hexadecimal number system has a base (radix) of 16 because it uses 16 symbols: 0–9 and A–F."
+},
+{
+  id: 9,
+  q: "What is the full form of RAM?",
+  o: ["Read Access Memory", "Random Access Memory", "Run Access Memory", "Rapid Access Memory"],
+  a: 1,
+  t: "Computer Fundamentals",
+  e: "RAM stands for Random Access Memory. It is a volatile primary memory that temporarily stores data and instructions currently being used by the computer."
+},
+{
+  id: 10,
+  q: "What is the full form of ROM?",
+  o: ["Random Only Memory", "Read Only Memory", "Run Only Memory", "Read Open Memory"],
+  a: 1,
+  t: "Computer Fundamentals",
+  e: "ROM stands for Read Only Memory. It is a non-volatile primary memory that retains stored data even when the power is turned off."
+},
+{
+  id: 11,
+  q: "What is the full form of DRAM?",
+  o: ["Dynamic Random Access Memory", "Direct Random Access Memory", "Digital Read Access Memory", "Dynamic Read Access Memory"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "DRAM stands for Dynamic Random Access Memory. It is a type of volatile memory that needs to be refreshed periodically to retain stored data."
+},
+{
+  id: 12,
+  q: "What is the full form of SRAM?",
+  o: ["Static Read Access Memory", "Synchronous Random Access Memory", "Static Random Access Memory", "Sequential Random Access Memory"],
+  a: 2,
+  t: "Computer Fundamentals",
+  e: "SRAM stands for Static Random Access Memory. It is a type of volatile memory that does not require periodic refreshing to retain data while power is supplied."
+},
+{
+  id: 13,
+  q: "What is the full form of SDRAM?",
+  o: ["Static Dynamic Random Access Memory", "Synchronous Dynamic Random Access Memory", "Serial Dynamic Random Access Memory", "Sequential Dynamic Random Access Memory"],
+  a: 1,
+  t: "Computer Fundamentals",
+  e: "SDRAM stands for Synchronous Dynamic Random Access Memory. It is a type of DRAM that operates in synchronization with the system clock."
+},
+{
+  id: 14,
+  q: "What is the full form of DDR RAM?",
+  o: ["Double Data Rate Random Access Memory", "Direct Data Read Random Access Memory", "Dynamic Data Rate Random Access Memory", "Dual Data Read Random Access Memory"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "DDR RAM stands for Double Data Rate Random Access Memory. It transfers data twice per clock cycle, increasing data transfer speed."
+},
+{
+  id: 15,
+  q: "What is the full form of PROM?",
+  o: ["Programmable Read Only Memory", "Permanent Random Only Memory", "Primary Read Only Memory", "Program Read Output Memory"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "PROM stands for Programmable Read Only Memory. It is a type of non-volatile memory that can be programmed only once after manufacturing."
+},
+{
+  id: 16,
+  q: "What is the full form of EPROM?",
+  o: ["Electrically Programmable Read Only Memory", "Erasable Programmable Read Only Memory", "Electronic Primary Read Only Memory", "Extended Programmable Read Only Memory"],
+  a: 1,
+  t: "Computer Fundamentals",
+  e: "EPROM stands for Erasable Programmable Read Only Memory. It is a non-volatile memory that can be erased using ultraviolet (UV) light and reprogrammed."
+},
+{
+  id: 17,
+  q: "What is the full form of EEPROM?",
+  o: ["Electrically Erasable Programmable Read Only Memory", "Electronically Enabled Programmable Read Only Memory", "Extended Erasable Primary Read Only Memory", "Electrically Enhanced Programmable Random Only Memory"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "EEPROM stands for Electrically Erasable Programmable Read Only Memory. It is a non-volatile memory that can be erased and reprogrammed electrically."
+},
+{
+  id: 18,
+  q: "What is the full form of SSD?",
+  o: ["Solid State Drive", "System Storage Device", "Secondary Storage Disk", "Solid Storage Data"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "SSD stands for Solid State Drive. It is a non-volatile secondary storage device that uses flash memory to store data and provides faster access than traditional hard disk drives."
+},
+{
+  id: 19,
+  q: "What is the full form of HDD?",
+  o: ["High Data Drive", "Hard Disk Drive", "Heavy Disk Device", "Hard Digital Drive"],
+  a: 1,
+  t: "Computer Fundamentals",
+  e: "HDD stands for Hard Disk Drive. It is a non-volatile secondary storage device that uses magnetic storage to store data."
+},
+{
+  id: 20,
+  q: "What is the full form of CD?",
+  o: ["Computer Disk", "Compact Disc", "Central Disk", "Common Disc"],
+  a: 1,
+  t: "Computer Fundamentals",
+  e: "CD stands for Compact Disc. It is an optical storage medium used to store digital data, audio, and video."
+},
+{
+  id: 21,
+  q: "What is the full form of DVD?",
+  o: ["Digital Video Disc", "Digital Versatile Disc", "Data Visual Disc", "Direct Video Drive"],
+  a: 1,
+  t: "Computer Fundamentals",
+  e: "DVD stands for Digital Versatile Disc. It is an optical storage medium used to store digital data, videos, and other multimedia content."
+},
+{
+  id: 22,
+  q: "What is the full form of SD Card?",
+  o: ["Secure Digital Card", "Storage Device Card", "System Data Card", "Standard Digital Card"],
+  a: 0,
+  t: "Computer Fundamentals",
+  e: "SD stands for Secure Digital. An SD card is a non-volatile flash memory card used to store digital data such as photos, videos, and documents."
+},
+{
+  id: 23,
+  q: "Which type of memory stores the Basic Input/Output System (BIOS)?",
+  o: ["RAM", "Cache Memory", "ROM", "Registers"],
+  a: 2,
+  t: "Computer Memory",
+  e: "Traditionally, BIOS firmware is stored in ROM. Modern computers generally store BIOS/UEFI firmware in non-volatile flash memory."
+},
+{
+  id: 24,
+  q: "Which memory is used during the booting process to load the operating system?",
+  o: ["ROM", "RAM", "Cache Memory", "Registers"],
+  a: 1,
+  t: "Computer Memory",
+  e: "RAM is used during the booting process to load the operating system and its required components so that the CPU can access and execute them."
+},
+{
+  id: 25,
+  q: "Which type of memory is erased using ultraviolet (UV) light?",
+  o: ["PROM", "EEPROM", "EPROM", "SRAM"],
+  a: 2,
+  t: "Computer Memory",
+  e: "EPROM (Erasable Programmable Read Only Memory) is erased using ultraviolet (UV) light and can then be reprogrammed."
+},
+{
+  id: 26,
+  q: "Which type of memory can be erased electrically?",
+  o: ["PROM", "EPROM", "EEPROM", "SRAM"],
+  a: 2,
+  t: "Computer Memory",
+  e: "EEPROM (Electrically Erasable Programmable Read Only Memory) can be erased and reprogrammed electrically without removing it from the computer."
+},
+{
+  id: 27,
+  q: "What is the high-speed memory located between the CPU and main memory?",
+  o: ["ROM", "Cache Memory", "Hard Disk", "Virtual Memory"],
+  a: 1,
+  t: "Computer Memory",
+  e: "Cache Memory is a high-speed memory that stores frequently used data and instructions to reduce the time required by the CPU to access main memory."
+},
+{
+  id: 28,
+  q: "In which type of memory, once the program or data is written, it cannot be changed?",
+  o: ["RAM", "PROM", "EEPROM", "SRAM"],
+  a: 1,
+  t: "Computer Memory",
+  e: "PROM (Programmable Read Only Memory) can be programmed only once. Once data is written, it cannot be erased or changed."
+},
+{
+  id: 29,
+  q: "Which type of memory must be refreshed many times per second?",
+  o: ["SRAM", "DRAM", "ROM", "PROM"],
+  a: 1,
+  t: "Computer Memory",
+  e: "DRAM (Dynamic Random Access Memory) must be refreshed periodically to retain its stored data because its capacitors gradually lose their charge."
+},
+{
+  id: 30,
+  q: "Which type of memory is generally used as cache memory?",
+  o: ["DRAM", "SRAM", "EPROM", "PROM"],
+  a: 1,
+  t: "Computer Memory",
+  e: "SRAM (Static Random Access Memory) is generally used to build cache memory because it is faster than DRAM and does not require periodic refreshing."
+},
+{
+  id: 31,
+  q: "Which memory is also known as read-write memory?",
+  o: ["ROM", "PROM", "RAM", "EPROM"],
+  a: 2,
+  t: "Computer Memory",
+  e: "RAM (Random Access Memory) is also known as read-write memory because data can be both read from and written to it."
+},
+{
+  id: 32,
+  q: "Which memory is permanently programmed by the manufacturer and cannot be erased?",
+  o: ["PROM", "EPROM", "Mask ROM", "EEPROM"],
+  a: 2,
+  t: "Computer Memory",
+  e: "Mask ROM is permanently programmed by the manufacturer during the manufacturing process. Its stored data cannot be erased or modified."
+},
+{
+  id: 33,
+  q: "Which of the following memory devices has no moving mechanical parts?",
+  o: ["HDD", "Floppy Disk", "SSD", "CD-ROM"],
+  a: 2,
+  t: "Computer Memory",
+  e: "SSD (Solid State Drive) has no moving mechanical parts. It uses flash memory to store data electronically."
+},
+{
+  id: 34,
+  q: "Which memory is also known as the working memory of a computer?",
+  o: ["ROM", "RAM", "Hard Disk", "DVD"],
+  a: 1,
+  t: "Computer Memory",
+  e: "RAM (Random Access Memory) is known as the working memory of a computer because it temporarily stores data and instructions currently being used by the CPU."
+},
+{
+  id: 35,
+  q: "The instructions for starting a computer are stored in which memory?",
+  o: ["RAM", "Cache Memory", "ROM chip", "Registers"],
+  a: 2,
+  t: "Computer Memory",
+  e: "ROM traditionally stores the firmware (BIOS/UEFI) containing instructions required to initialize hardware and start the computer."
+},
+{
+  id: 36,
+  q: "Which memory can be programmed only once by the user and cannot be erased afterward?",
+  o: ["EPROM", "EEPROM", "PROM", "SRAM"],
+  a: 2,
+  t: "Computer Memory",
+  e: "PROM (Programmable Read Only Memory) can be programmed only once by the user. Once programmed, its data cannot be erased or modified."
+},
+{
+  id: 37,
+  q: "Which memory is used to store the operating system and applications while they are running?",
+  o: ["ROM", "RAM", "HDD", "DVD"],
+  a: 1,
+  t: "Computer Memory",
+  e: "RAM (Random Access Memory) temporarily stores the operating system and application data while they are running, allowing the CPU to access them quickly."
+},
+{
+  id: 38,
+  q: "What is the smallest unit of computer memory?",
+  o: ["Byte", "Bit", "Nibble", "Word"],
+  a: 1,
+  t: "Computer Memory",
+  e: "A bit (Binary Digit) is the smallest unit of computer memory. It can store either 0 or 1."
+},
+{
+  id: 39,
+  q: "In computer memory, 1 bit is equal to?",
+  o: ["4 Bytes", "8 Bytes", "1 Binary Digit", "2 Binary Digits"],
+  a: 2,
+  t: "Computer Memory",
+  e: "1 bit is equal to 1 binary digit. It can represent either 0 or 1."
+},
+{
+  id: 40,
+  q: "In computer memory, one nibble is equal to?",
+  o: ["2 Bits", "4 Bits", "8 Bits", "16 Bits"],
+  a: 1,
+  t: "Computer Memory",
+  e: "One nibble is equal to 4 bits. It represents half of a byte."
+},
+{
+  id: 41,
+  q: "In computer memory, one byte is equal to?",
+  o: ["2 Bits", "4 Bits", "8 Bits", "16 Bits"],
+  a: 2,
+  t: "Computer Memory",
+  e: "One byte is equal to 8 bits. It is a standard unit used to measure computer memory and data storage."
+},
+{
+  id: 42,
+  q: "In computer memory, 1 KB is equal to?",
+  o: ["1000 Bytes", "1024 Bytes", "1024 Bits", "100 Bytes"],
+  a: 1,
+  t: "Computer Memory",
+  e: "In the traditional binary-based measurement used in computer fundamentals, 1 KB is commonly considered equal to 1024 bytes (1 KiB)."
+},
+{
+  id: 43,
+  q: "In computer memory, 1 MB is equal to?",
+  o: ["1024 KB", "1000 KB", "1024 Bytes", "100 KB"],
+  a: 0,
+  t: "Computer Memory",
+  e: "In the traditional binary-based measurement used in computer fundamentals, 1 MB is commonly considered equal to 1024 KB (1 MiB)."
+},
+{
+  id: 44,
+  q: "In computer memory, 1 GB is equal to?",
+  o: ["1000 MB", "1024 MB", "1024 KB", "100 MB"],
+  a: 1,
+  t: "Computer Memory",
+  e: "In the traditional binary-based measurement used in computer fundamentals, 1 GB is commonly considered equal to 1024 MB (1 GiB)."
+},
+{
+  id: 45,
+  q: "In computer memory, 1 TB is equal to?",
+  o: ["1000 GB", "1024 GB", "1024 MB", "100 GB"],
+  a: 1,
+  t: "Computer Memory",
+  e: "In the traditional binary-based measurement used in computer fundamentals, 1 TB is commonly considered equal to 1024 GB (1 TiB)."
+},
+{
+  id: 46,
+  q: "In computer memory, 1 PB is equal to?",
+  o: ["1000 TB", "1024 TB", "1024 GB", "100 TB"],
+  a: 1,
+  t: "Computer Memory",
+  e: "In the traditional binary-based measurement used in computer fundamentals, 1 PB is commonly considered equal to 1024 TB (1 PiB)."
+},
+{
+  id: 47,
+  q: "In computer memory, 1 EB is equal to?",
+  o: ["1000 PB", "1024 PB", "1024 TB", "100 PB"],
+  a: 1,
+  t: "Computer Memory",
+  e: "In the traditional binary-based measurement used in computer fundamentals, 1 EB is commonly considered equal to 1024 PB (1 EiB)."
+},
+{
+  id: 48,
+  q: "In computer memory, 1 ZB is equal to?",
+  o: ["1000 EB", "1024 EB", "1024 PB", "100 EB"],
+  a: 1,
+  t: "Computer Memory",
+  e: "In the traditional binary-based measurement used in computer fundamentals, 1 ZB is commonly considered equal to 1024 EB (1 ZiB)."
+},
+{
+  id: 49,
+  q: "In computer memory, 1 YB is equal to?",
+  o: ["1000 ZB", "1024 ZB", "1024 EB", "100 ZB"],
+  a: 1,
+  t: "Computer Memory",
+  e: "In the traditional binary-based measurement used in computer fundamentals, 1 YB is commonly considered equal to 1024 ZB (1 YiB)."
+},
+{
+  id: 50,
+  q: "In computer memory, 1 RB is equal to?",
+  o: ["1000 YB", "1024 YB", "1024 ZB", "100 YB"],
+  a: 1,
+  t: "Computer Memory",
+  e: "RB stands for Ronnabyte. In the binary-based convention, 1 RB is equal to 1024 YB (1 RiB)."
+},
+{
+  id: 51,
+  q: "In computer memory, 1 QB is equal to?",
+  o: ["1000 RB", "1024 RB", "1000 YB", "1024 YB"],
+  a: 0,
+  t: "Computer Memory",
+  e: "QB stands for Quettabyte. In the decimal-based SI system, 1 QB = 1000 RB (Ronnabytes)."
+},
+{
+  id: 52,
+  q: "Which is the fastest memory in a computer?",
+  o: ["RAM", "Cache Memory", "Registers", "ROM"],
+  a: 2,
+  t: "Computer Memory",
+  e: "Registers are the fastest memory units in a computer. They are located inside the CPU and hold data, instructions, and addresses temporarily during processing."
+},
+{
+  id: 53,
+  q: "Which type of memory is used to increase the effective size of main memory by using secondary memory?",
+  o: ["Cache Memory", "Virtual Memory", "Register Memory", "ROM"],
+  a: 1,
+  t: "Computer Memory",
+  e: "Virtual Memory uses a portion of secondary storage (HDD or SSD) to extend the apparent capacity of main memory (RAM), allowing the computer to run larger programs."
+},
+{
+  id: 54,
+  q: "Which type of memory is also known as Content Addressable Memory (CAM)?",
+  o: ["RAM", "ROM", "Associative Memory", "Virtual Memory"],
+  a: 2,
+  t: "Computer Memory",
+  e: "Associative Memory is also known as Content Addressable Memory (CAM). It searches data based on its content rather than its memory address."
+},
+{
+  id: 55,
+  q: "Who is the creator of the C programming language?",
+  o: ["James Gosling", "Dennis Ritchie", "Bjarne Stroustrup", "Ken Thompson"],
+  a: 1,
+  t: "C Programming",
+  e: "Dennis Ritchie developed the C programming language at Bell Laboratories in the early 1970s."
+},
+{
+  id: 56,
+  q: "Which is the correct file extension of a C source program?",
+  o: [".cpp", ".java", ".c", ".py"],
+  a: 2,
+  t: "C Programming",
+  e: "The .c extension is used for C source code files. The .cpp extension is commonly used for C++ source code files."
+},
+{
+  id: 57,
+  q: "In C programming, which function is used to open a file?",
+  o: ["fopen()", "fclose()", "fprintf()", "fscanf()"],
+  a: 0,
+  t: "C Programming",
+  e: "The fopen() function is used to open a file in C. To open a file for reading, the mode \"r\" is used, for example: fopen(\"file.txt\", \"r\")."
+},
+{
+  id: 58,
+  q: "In C, which data type is used to store real numbers?",
+  o: ["int", "char", "float", "void"],
+  a: 2,
+  t: "C Programming",
+  e: "The float data type is used to store real (floating-point) numbers with decimal values, such as 3.14 and 5.75."
+},
+{
+  id: 59,
+  q: "In C, which data type is used to store a single character?",
+  o: ["int", "char", "float", "double"],
+  a: 1,
+  t: "C Programming",
+  e: "The char data type is used to store a single character, such as 'A', 'b', or '5'."
+},
+{
+  id: 60,
+  q: "In C, which data type is used to store whole numbers?",
+  o: ["float", "char", "int", "double"],
+  a: 2,
+  t: "C Programming",
+  e: "The int data type is used to store whole numbers (integers), such as 10, 25, and -50, without decimal points."
+},
+{
+  id: 61,
+  q: "In C, which data type is used to store large decimal numbers with the highest precision among the standard floating-point types?",
+  o: ["float", "int", "double", "long double"],
+  a: 3,
+  t: "C Programming",
+  e: "The long double data type provides at least as much precision as double and is used for high-precision floating-point calculations. Its actual precision depends on the compiler and platform."
+},
+{
+  id: 62,
+  q: "In C, which data type is used to store a single-precision floating-point number?",
+  o: ["int", "float", "double", "long double"],
+  a: 1,
+  t: "C Programming",
+  e: "The float data type is generally used to store single-precision floating-point numbers, typically using 32 bits."
+},
+{
+  id: 63,
+  q: "Which format specifier is used to print an integer in C?",
+  o: ["%f", "%c", "%d", "%s"],
+  a: 2,
+  t: "C Programming",
+  e: "The %d format specifier is used with printf() to print an integer value of type int."
+},
+{
+  id: 64,
+  q: "Which format specifier is used to print a float value in C?",
+  o: ["%d", "%c", "%f", "%s"],
+  a: 2,
+  t: "C Programming",
+  e: "The %f format specifier is used with printf() to print floating-point values of type float or double."
+},
+{
+  id: 65,
+  q: "Which format specifier is used to print a character in C?",
+  o: ["%d", "%f", "%c", "%s"],
+  a: 2,
+  t: "C Programming",
+  e: "The %c format specifier is used with printf() to print a single character."
+},
+{
+  id: 66,
+  q: "Which format specifier is used to print a double value in C?",
+  o: ["%d", "%f", "%c", "%s"],
+  a: 1,
+  t: "C Programming",
+  e: "The %f format specifier is used with printf() to print a double value in C. In printf(), float arguments are also promoted to double."
+},
+{
+  id: 67,
+  q: "Which format specifier is used to read (scan) a double value in C?",
+  o: ["%d", "%f", "%lf", "%c"],
+  a: 2,
+  t: "C Programming",
+  e: "The %lf format specifier is used with scanf() to read a double value in C."
+},
+{
+  id: 68,
+  q: "Which format specifier is used to print a long int in C?",
+  o: ["%d", "%ld", "%lf", "%lld"],
+  a: 1,
+  t: "C Programming",
+  e: "The %ld format specifier is used with printf() to print a long int value in C."
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
   {
-    id: 1,
-    q: "Which data structure follows the LIFO principle?",
-    o: ["Queue", "Stack", "Tree", "Graph"],
-    a: 1,
-    t: "Data Structures",
-    e: "Stack follows Last In, First Out (LIFO)."
-  },
-  {
-    id: 2,
-    q: "What is the worst-case time complexity of binary search on a sorted array?",
-    o: ["O(n)", "O(1)", "O(log n)", "O(n log n)"],
-    a: 2,
-    t: "Algorithms",
-    e: "Binary search halves the search range at each step."
-  },
-  {
-    id: 3,
+    id: 10000,
     q: "Which of the following is not a basic data type in C?",
     o: ["int", "char", "float", "array"],
     a: 3,
